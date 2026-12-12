@@ -10,6 +10,8 @@
 
 <p><a href="https://github.com/hossamxp2025/Mycar/releases/tag/v2.4.50"><strong>تحميل MyCar Pro 2.4.50</strong></a> · <a href="https://daleel-apps.n8n-h2025.workers.dev/apps/mycar-pro/">صفحة التطبيق والتحديثات</a> · <a href="https://daleel-apps.n8n-h2025.workers.dev/apps/mycar-pro/help/">مركز الحلول بالصور</a></p>
 
+<p>جُرّب ملف التثبيت المنشور وعمل على شاشة سيارة فعلية، بحسب اختبار صاحب التطبيق.</p>
+
 <h2>الكود المصدري لـ mycar-open</h2>
 
 <p>يحتوي جذر المستودع على مشروع <code>mycar-open</code>، وهو تنفيذ مستقل قيد التطوير. يضم مكتبات OBD‑II لقراءة بيانات السيارة، وطبقة اتصال بأندرويد، ومحاكيًا للاختبارات، ومحركًا للثيمات.</p>

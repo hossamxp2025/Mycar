@@ -12,16 +12,16 @@
 
 | الـ module | الحالة |
 |---|---|
-| `:obd:protocol` | **PASS** — 124 tests, 0 failed |
+| `:obd:protocol` | **PASS** — 149 tests, 0 failed |
 | `:obd:transport` | **PASS** — 42 tests, 0 failed |
+| `:obd:session` | **PASS** — 31 tests, 0 failed |
 | `:obd:engine` | **PASS** — 32 tests, 0 failed |
 | `:sim` | **PASS** — 59 tests, 0 failed |
 | `:theme:engine` | **PASS** — 116 tests, 0 failed |
 | `:obd:transport-android` | **PASS (compile + lint فقط)** — 0 tests، يحتاج جهازًا |
 | باقي الـ modules | **NOT STARTED** (معطّلة في `settings.gradle.kts`) |
 
-آخر تشغيل فعلي: `gradle build --rerun-tasks` — نتيجة `BUILD SUCCESSFUL`،
-**257 اختبارًا، صفر فشل**، ويشمل Android lint.
+نجح `gradlew.bat build --offline` مع Android SDK Platform 35 وBuild Tools 34.0.0، بما في ذلك Android lint. نجحت **429 حالة اختبار** في وحدات JVM دون فشل.
 
 التقارير: `<module>/build/reports/tests/test/index.html`.
 
@@ -259,6 +259,8 @@ serializers مولّدة: المولّد يعطي `MissingFieldException` باس
 ## البناء
 
 يحتاج المشروع إلى JDK 17 وAndroid SDK Platform 35 وBuild Tools 34.0.0. اضبط متغير البيئة `ANDROID_HOME` على مسار SDK، ثم شغّل الأمر من جذر المستودع.
+
+إذا كان على جهازك أكثر من Android SDK، اختر المسار الذي يحتوي على `platforms/android-35` و`build-tools/34.0.0`. يمكنك تحديده لهذا المشروع في `local.properties` عبر `sdk.dir`.
 
 - Windows: `.\gradlew.bat build`
 - Linux وmacOS: `./gradlew build`
