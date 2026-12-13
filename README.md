@@ -8,15 +8,15 @@
 
 <p>MyCar Pro يجمع لوحة قيادة قابلة للتخصيص وواجهة لفحص السيارة في تطبيق واحد لشاشات أندرويد. اعرض عداد السرعة أو الخريطة، وتحكّم في الصوت من الشاشة الرئيسية. وصّل قطعة OBD‑II متوافقة لمتابعة القراءات والأعطال التي تتيحها سيارتك.</p>
 
-<p><a href="https://github.com/hossamxp2025/Mycar/releases/tag/v2.4.50"><strong>تحميل MyCar Pro 2.4.50</strong></a> · <a href="https://daleel-apps.n8n-h2025.workers.dev/apps/mycar-pro/">صفحة التطبيق والتحديثات</a> · <a href="https://daleel-apps.n8n-h2025.workers.dev/apps/mycar-pro/help/">مركز الحلول بالصور</a></p>
+<p><a href="https://github.com/hossamxp2025/Mycar/releases/latest"><strong>تحميل أحدث إصدار من MyCar Pro</strong></a> · <a href="https://daleel-apps.n8n-h2025.workers.dev/apps/mycar-pro/">صفحة التطبيق والتحديثات</a> · <a href="https://daleel-apps.n8n-h2025.workers.dev/apps/mycar-pro/help/">مركز الحلول بالصور</a></p>
 
-<p>جُرّب ملف التثبيت المنشور وعمل على شاشة سيارة فعلية، بحسب اختبار صاحب التطبيق.</p>
+<p>جُرّب <a href="https://github.com/hossamxp2025/Mycar/releases/tag/v2.4.50">الإصدار 2.4.50</a> وعمل على شاشة سيارة فعلية، بحسب اختبار صاحب التطبيق.</p>
 
 <h2>الكود المصدري لـ mycar-open</h2>
 
 <p>يحتوي جذر المستودع على مشروع <code>mycar-open</code>، وهو تنفيذ مستقل قيد التطوير. يضم مكتبات OBD‑II لقراءة بيانات السيارة، وطبقة اتصال بأندرويد، ومحاكيًا للاختبارات، ومحركًا للثيمات.</p>
 
-<p>البناء الحالي ينتج مكتبات ويشغّل اختبارات المشروع. واجهة اللانشر ووحدة التطبيق الكامل ما زالتا ضمن خطة المشروع. ملف التثبيت الجاهز لـ MyCar Pro 2.4.50 متاح من صفحة الإصدار.</p>
+<p>البناء الحالي ينتج مكتبات ويشغّل اختبارات المشروع. واجهة اللانشر ووحدة التطبيق الكامل ما زالتا ضمن خطة المشروع. ملف التثبيت الجاهز لـ MyCar Pro متاح ضمن إصدارات GitHub.</p>
 
 <p>لبناء السورس يلزم JDK 17 وAndroid SDK Platform 35 وBuild Tools 34.0.0. على Windows شغّل <code>.\gradlew.bat build</code>، وعلى Linux وmacOS شغّل <code>./gradlew build</code>. راجع <a href="docs/mycar-open.md">توثيق الوحدات وإعداد البناء</a>.</p>
 
@@ -54,7 +54,7 @@
 <h2>التثبيت</h2>
 
 <ol>
-  <li>نزّل ملف <code>MyCar-Pro-2.4.50.apk</code> من <a href="https://github.com/hossamxp2025/Mycar/releases/tag/v2.4.50">صفحة الإصدار</a>.</li>
+  <li>نزّل ملف APK من <a href="https://github.com/hossamxp2025/Mycar/releases/latest">صفحة أحدث إصدار</a>.</li>
   <li>افتح الملف من شاشة السيارة. لو طلب أندرويد إذن التثبيت من المصدر اللي فتحت منه الملف، اسمح به لإكمال التثبيت.</li>
   <li>افتح التطبيق، واختر اللغة والثيم من معالج الإعداد. لو شاشتك تدعم تغيير الواجهة الرئيسية، اختَر MyCar Pro من تطبيقات أندرويد الافتراضية.</li>
 </ol>
